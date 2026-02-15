@@ -1,16 +1,46 @@
-## Hi there 👋
+# Pedro Tolvo
 
-<!--
-**tolvo/tolvo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer. Former lawyer. BSc in Information Systems @ USP. Brazil based.
 
-Here are some ideas to get you started:
+I work with backend systems, web applications, RPA, and high-performance computing.  
+My background in law gives me a strong attention to technical and regulatory details, system reliability, and structured problem solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+### Programming Languages
+
+**Main**
+
+- Go
+- Python
+- TypeScript / JavaScript
+
+**Other**
+
+- C
+- Java
+- Ruby
+
+### Frameworks & Libraries
+
+- FastAPI, Django
+- NestJS, Express
+- Rails, Spring Boot
+- Playwright, Selenium
+
+### Databases
+
+- PostgreSQL
+- MySQL
+- SQLite
+- MongoDB
+- Redis
+
+### Cloud & Infrastructure
+
+- Cloudflare Workers
+
+## Links
+
+- 🌐 Website: https://tolvo.dev
+- 💼 LinkedIn: https://www.linkedin.com/in/tolvo/
