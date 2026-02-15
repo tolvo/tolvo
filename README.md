@@ -38,6 +38,7 @@ My background in law gives me a strong attention to technical and regulatory det
 
 ### Cloud & Infrastructure
 
+- Docker
 - Cloudflare Workers
 
 ## Links
